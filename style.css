@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333333;
+}
+
+#taskForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+#taskInput:focus {
+  outline: none;
+  border-color: #4a6cf7;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4a6cf7;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3a58d6;
+}
+
+#tasklist {
+  list-style: none;
+}
+
+#tasklist li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #f7f8fa;
+  border-radius: 8px;
+  color: #333333;
+  cursor: pointer;
+}
+
+#tasklist li.done {
+  color: #999999;
+  text-decoration: line-through;
+}
+
+#tasklist li button {
+  padding: 6px 10px;
+  background: #ee5253;
+  font-size: 0.85rem;
+}
+
+#tasklist li button:hover {
+  background: #d63c3d;
+}
